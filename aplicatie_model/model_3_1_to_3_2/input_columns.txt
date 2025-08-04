@@ -1,0 +1,25 @@
+﻿Vârstă
+MedieAbsolvire
+Sex_F
+Sex_M
+Domiciliu_Rural
+Domiciliu_Urban
+ProfilAnterior_Economic
+ProfilAnterior_Mate-Info
+ProfilAnterior_Uman
+ProfilAnterior_Științe sociale
+FormăÎnvățământ_ID
+FormăÎnvățământ_IF
+Analiza datelor (S1) (S1) (S1) (S1) (S1)
+Cercetări operaționale (S1) (S1) (S1) (S1) (S1)
+Cibernetica sistemelor economice (S1) (S1) (S1) (S1) (S1)
+Demografie (S1) (S1) (S1) (S1) (S1)
+Dinamica sistemelor economice (S1) (S1) (S1) (S1) (S1)
+Economia și gestiunea riscului (S1) (S1) (S1) (S1) (S1)
+Modelare stochastică în domeniul economic (S1) (S1) (S1) (S1) (S1)
+Multimedia (S1) (S1) (S1) (S1) (S1)
+Robotică (S1) (S1) (S1) (S1) (S1)
+SGBD Oracle (S1) (S1) (S1) (S1) (S1)
+Sisteme suport de decizie (S1) (S1) (S1) (S1) (S1)
+Sondaje și anchete statistice (S1) (S1) (S1) (S1) (S1)
+Tehnologii Web (S1) (S1) (S1) (S1) (S1)

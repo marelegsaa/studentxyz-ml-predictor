@@ -1,0 +1,20 @@
+﻿Vârstă
+MedieAbsolvire
+Sex_F
+Sex_M
+Domiciliu_Rural
+Domiciliu_Urban
+ProfilAnterior_Economic
+ProfilAnterior_Mate-Info
+ProfilAnterior_Uman
+ProfilAnterior_Științe sociale
+FormăÎnvățământ_ID
+FormăÎnvățământ_IF
+Algoritmi și tehnici de programare (S2) (S2)
+Analiză matematică (S2) (S2)
+Bazele ciberneticii economice (S2) (S2)
+Contabilitate (S2) (S2)
+Educație fizică (S2) (S2)
+Marketing (S2) (S2)
+Sisteme de operare (S2) (S2)
+Statistică (S2) (S2)

@@ -1,0 +1,22 @@
+﻿Vârstă
+MedieAbsolvire
+Sex_F
+Sex_M
+Domiciliu_Rural
+Domiciliu_Urban
+ProfilAnterior_Economic
+ProfilAnterior_Mate-Info
+ProfilAnterior_Uman
+ProfilAnterior_Științe sociale
+FormăÎnvățământ_ID
+FormăÎnvățământ_IF
+Algebră (S1)
+Bazele cercetărilor operaționale (S1)
+Bazele programării calculatoarelor (S1)
+Bazele statisticii (S1)
+Bazele tehnologiei informației (S1)
+Economie (S1)
+Educație fizică (S1)
+Limba engleză și comunicare de specialitate (S1)
+Limba franceză și comunicare de specialitate (S1)
+Limba română și comunicare de specialitate (S1)

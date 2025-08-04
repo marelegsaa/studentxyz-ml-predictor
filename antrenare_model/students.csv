@@ -1,0 +1,501 @@
+IDStudent,Sex,Vârstă,Domiciliu,ProfilAnterior,MedieAbsolvire,FormăÎnvățământ,TipBursă,NotăLicență,Absolvent
+S0001,M,19,Rural,Științe sociale,8.05,IF,Nicio bursă,7.98,1
+S0002,F,18,Rural,Economic,7.1,IF,Nicio bursă,7.4,1
+S0003,M,20,Rural,Uman,8.7,IF,Merit,7.95,1
+S0004,M,22,Rural,Uman,7.65,ID,Merit,8.36,1
+S0005,M,21,Urban,Științe sociale,6.91,IF,Nicio bursă,7.62,1
+S0006,F,19,Rural,Uman,7.7,IF,Nicio bursă,7.63,1
+S0007,M,21,Rural,Economic,9.05,IF,Nicio bursă,8.41,1
+S0008,M,21,Rural,Mate-Info,8.6,IF,Merit,8.17,1
+S0009,M,19,Urban,Mate-Info,7.76,IF,Nicio bursă,8.22,1
+S0010,F,21,Rural,Mate-Info,7.76,IF,Nicio bursă,7.74,1
+S0011,M,21,Urban,Științe sociale,7.77,ID,Nicio bursă,8.06,1
+S0012,M,19,Rural,Uman,9.45,IF,Nicio bursă,7.65,1
+S0013,M,21,Urban,Economic,8.27,IF,Nicio bursă,8.73,1
+S0014,M,21,Urban,Uman,8.3,IF,Nicio bursă,8.82,1
+S0015,F,22,Rural,Uman,8.72,ID,Merit,7.09,1
+S0016,M,22,Rural,Uman,8.17,IF,Socială,7.64,1
+S0017,F,18,Urban,Mate-Info,7.82,IF,Merit,7.3,1
+S0018,F,19,Rural,Economic,7.86,IF,Socială,7.81,1
+S0019,F,21,Urban,Economic,7.95,IF,Socială,8.15,1
+S0020,M,21,Urban,Uman,7.97,IF,Merit,7.33,1
+S0021,F,21,Urban,Mate-Info,8.51,IF,Merit,7.65,1
+S0022,M,26,Urban,Mate-Info,8.04,IF,Merit,7.6,1
+S0023,F,21,Urban,Economic,8.51,IF,Nicio bursă,8.32,1
+S0024,F,22,Rural,Mate-Info,7.94,ID,Nicio bursă,8.24,1
+S0025,F,22,Urban,Mate-Info,8.06,IF,Merit,7.77,1
+S0026,F,21,Urban,Mate-Info,6.6,IF,Nicio bursă,8.31,1
+S0027,F,20,Rural,Științe sociale,8.64,IF,Socială,7.87,1
+S0028,F,22,Urban,Uman,8.24,IF,Merit,8.04,1
+S0029,F,19,Rural,Economic,8.7,IF,Merit,9.2,1
+S0030,F,20,Rural,Economic,5.97,IF,Socială,9.0,1
+S0031,M,20,Rural,Științe sociale,9.46,IF,Nicio bursă,7.42,1
+S0032,M,21,Urban,Uman,7.9,IF,Nicio bursă,8.7,1
+S0033,F,24,Urban,Economic,8.78,IF,Merit,8.69,1
+S0034,F,18,Urban,Mate-Info,7.27,IF,Merit,7.51,1
+S0035,F,22,Rural,Economic,8.43,IF,Socială,8.69,1
+S0036,M,18,Urban,Mate-Info,7.26,IF,Merit,9.12,1
+S0037,F,20,Rural,Științe sociale,7.56,IF,Merit,7.53,1
+S0038,M,22,Urban,Mate-Info,9.34,IF,Merit,7.65,1
+S0039,M,21,Rural,Economic,7.87,IF,Nicio bursă,8.81,1
+S0040,M,19,Urban,Economic,8.15,IF,Nicio bursă,8.36,1
+S0041,M,19,Urban,Economic,8.61,IF,Socială,8.53,1
+S0042,M,22,Urban,Științe sociale,8.35,IF,Nicio bursă,8.4,1
+S0043,F,19,Rural,Științe sociale,8.11,IF,Merit,8.43,1
+S0044,F,21,Rural,Uman,8.26,ID,Socială,7.4,1
+S0045,F,21,Urban,Economic,9.68,ID,Merit,8.83,1
+S0046,F,20,Urban,Mate-Info,7.96,ID,Nicio bursă,8.9,1
+S0047,F,24,Rural,Științe sociale,8.14,IF,Nicio bursă,8.06,1
+S0048,M,21,Rural,Economic,8.74,IF,Nicio bursă,8.17,1
+S0049,F,17,Rural,Economic,8.77,ID,Merit,7.28,1
+S0050,F,21,Urban,Științe sociale,8.83,IF,Nicio bursă,8.51,1
+S0051,M,20,Rural,Uman,8.45,IF,Merit,8.54,1
+S0052,F,22,Urban,Științe sociale,7.2,IF,Nicio bursă,8.16,1
+S0053,M,19,Rural,Științe sociale,9.14,IF,Socială,8.87,1
+S0054,F,20,Urban,Mate-Info,7.2,ID,Socială,8.0,1
+S0055,M,21,Rural,Mate-Info,8.21,IF,Socială,8.54,1
+S0056,F,22,Rural,Uman,7.47,IF,Nicio bursă,7.59,1
+S0057,F,19,Rural,Economic,7.96,IF,Merit,8.19,1
+S0058,M,20,Rural,Științe sociale,8.23,IF,Nicio bursă,8.1,1
+S0059,M,20,Rural,Uman,8.22,IF,Merit,8.34,1
+S0060,M,20,Urban,Mate-Info,8.3,IF,Nicio bursă,7.98,1
+S0061,M,23,Rural,Științe sociale,9.13,IF,Nicio bursă,8.12,1
+S0062,M,21,Rural,Economic,8.32,ID,Nicio bursă,8.7,1
+S0063,M,19,Rural,Mate-Info,7.83,IF,Socială,7.94,1
+S0064,M,22,Urban,Mate-Info,8.67,IF,Socială,7.24,1
+S0065,M,24,Rural,Mate-Info,8.83,IF,Merit,9.25,1
+S0066,F,22,Urban,Uman,7.14,IF,Nicio bursă,9.03,1
+S0067,F,18,Rural,Economic,8.42,IF,Merit,7.42,1
+S0068,M,20,Rural,Științe sociale,8.49,IF,Socială,8.61,1
+S0069,F,22,Urban,Uman,7.79,IF,Merit,7.9,1
+S0070,F,19,Rural,Uman,8.96,IF,Merit,8.36,1
+S0071,F,21,Urban,Uman,7.89,ID,Nicio bursă,8.38,1
+S0072,F,22,Urban,Mate-Info,8.09,IF,Merit,8.06,1
+S0073,M,19,Rural,Economic,7.88,IF,Nicio bursă,7.73,1
+S0074,F,20,Urban,Uman,8.01,IF,Merit,7.79,1
+S0075,M,16,Rural,Științe sociale,7.23,IF,Merit,7.65,1
+S0076,F,19,Rural,Economic,6.99,IF,Socială,7.7,1
+S0077,F,20,Urban,Științe sociale,9.12,ID,Merit,8.16,1
+S0078,F,19,Urban,Economic,7.41,ID,Merit,7.77,1
+S0079,M,23,Urban,Științe sociale,7.31,IF,Nicio bursă,8.61,1
+S0080,F,18,Urban,Mate-Info,6.49,ID,Merit,9.09,1
+S0081,M,20,Rural,Uman,7.55,IF,Nicio bursă,7.85,1
+S0082,F,21,Rural,Științe sociale,7.07,IF,Merit,8.34,1
+S0083,M,23,Urban,Economic,9.15,IF,Merit,8.5,1
+S0084,F,18,Rural,Uman,8.71,ID,Nicio bursă,8.48,1
+S0085,M,22,Rural,Uman,7.52,IF,Merit,8.25,1
+S0086,M,21,Rural,Economic,9.58,IF,Merit,8.65,1
+S0087,F,19,Rural,Științe sociale,8.69,IF,Merit,8.49,1
+S0088,M,21,Urban,Mate-Info,7.77,IF,Merit,7.46,1
+S0089,F,21,Urban,Mate-Info,6.25,IF,Nicio bursă,8.72,1
+S0090,F,20,Rural,Științe sociale,9.6,ID,Merit,8.73,1
+S0091,F,21,Urban,Uman,7.03,IF,Nicio bursă,7.74,1
+S0092,F,20,Urban,Uman,6.85,IF,Nicio bursă,8.22,1
+S0093,F,21,Urban,Uman,8.72,ID,Socială,8.61,1
+S0094,F,21,Rural,Uman,9.71,IF,Nicio bursă,8.07,1
+S0095,F,23,Rural,Științe sociale,8.97,ID,Merit,8.84,1
+S0096,F,19,Rural,Uman,8.39,IF,Nicio bursă,9.62,1
+S0097,F,24,Urban,Economic,8.42,IF,Merit,7.73,1
+S0098,F,18,Rural,Uman,8.6,IF,Nicio bursă,7.37,1
+S0099,F,20,Rural,Mate-Info,8.53,ID,Socială,8.38,1
+S0100,M,21,Urban,Uman,8.2,IF,Merit,8.63,1
+S0101,M,21,Rural,Științe sociale,8.07,IF,Nicio bursă,8.06,1
+S0102,F,20,Rural,Mate-Info,7.96,IF,Nicio bursă,9.07,1
+S0103,F,20,Urban,Științe sociale,7.47,IF,Merit,7.4,1
+S0104,F,20,Urban,Științe sociale,7.8,IF,Merit,8.62,1
+S0105,F,20,Urban,Mate-Info,6.81,IF,Nicio bursă,7.84,1
+S0106,F,22,Rural,Științe sociale,7.93,ID,Nicio bursă,9.23,1
+S0107,F,21,Rural,Științe sociale,7.31,IF,Nicio bursă,9.4,1
+S0108,F,19,Rural,Uman,7.23,IF,Nicio bursă,7.74,1
+S0109,F,22,Urban,Economic,8.13,IF,Nicio bursă,7.87,1
+S0110,M,21,Urban,Științe sociale,8.97,ID,Nicio bursă,8.72,1
+S0111,F,22,Rural,Științe sociale,8.64,IF,Merit,7.97,1
+S0112,M,21,Rural,Științe sociale,6.9,IF,Merit,8.17,1
+S0113,F,19,Urban,Uman,7.31,IF,Nicio bursă,8.22,1
+S0114,F,20,Urban,Economic,8.66,IF,Nicio bursă,7.05,1
+S0115,M,22,Urban,Mate-Info,7.31,IF,Merit,8.19,1
+S0116,F,21,Urban,Uman,7.84,IF,Merit,7.79,1
+S0117,M,20,Rural,Uman,8.39,IF,Nicio bursă,7.9,1
+S0118,F,21,Urban,Economic,7.32,IF,Socială,9.07,1
+S0119,F,22,Rural,Economic,8.07,IF,Socială,7.45,1
+S0120,M,20,Rural,Uman,7.07,IF,Socială,8.69,1
+S0121,F,21,Rural,Mate-Info,7.58,IF,Merit,8.03,1
+S0122,M,20,Urban,Uman,8.22,IF,Merit,8.03,1
+S0123,F,20,Urban,Economic,6.88,IF,Merit,8.67,1
+S0124,M,22,Urban,Mate-Info,8.31,IF,Merit,8.4,1
+S0125,M,22,Urban,Economic,7.99,IF,Nicio bursă,8.54,1
+S0126,F,22,Rural,Mate-Info,8.39,IF,Socială,8.78,1
+S0127,F,22,Urban,Științe sociale,8.16,IF,Nicio bursă,8.0,1
+S0128,M,21,Urban,Economic,8.95,IF,Nicio bursă,7.83,1
+S0129,F,22,Rural,Economic,8.09,IF,Merit,7.55,1
+S0130,F,20,Urban,Uman,7.7,IF,Nicio bursă,7.7,1
+S0131,F,21,Rural,Economic,8.09,IF,Socială,9.97,1
+S0132,M,20,Rural,Economic,8.38,IF,Nicio bursă,8.95,1
+S0133,M,21,Rural,Științe sociale,8.03,IF,Merit,7.39,1
+S0134,M,21,Rural,Economic,8.03,IF,Nicio bursă,7.41,1
+S0135,M,19,Rural,Științe sociale,7.51,IF,Nicio bursă,8.49,1
+S0136,M,24,Rural,Științe sociale,7.54,ID,Merit,8.53,1
+S0137,M,19,Rural,Științe sociale,7.02,IF,Merit,8.53,1
+S0138,M,19,Rural,Științe sociale,9.22,IF,Nicio bursă,8.05,1
+S0139,M,22,Urban,Mate-Info,7.13,IF,Nicio bursă,8.12,1
+S0140,M,22,Urban,Uman,7.51,IF,Merit,8.4,1
+S0141,F,21,Urban,Mate-Info,7.5,IF,Nicio bursă,8.25,1
+S0142,M,21,Urban,Economic,8.63,IF,Merit,6.87,1
+S0143,F,20,Rural,Mate-Info,7.79,IF,Nicio bursă,8.06,1
+S0144,F,19,Urban,Mate-Info,8.87,ID,Merit,7.69,1
+S0145,F,21,Rural,Economic,7.53,IF,Nicio bursă,8.31,1
+S0146,M,19,Urban,Economic,8.2,IF,Merit,9.99,1
+S0147,M,22,Urban,Economic,7.42,IF,Merit,8.42,1
+S0148,M,20,Urban,Mate-Info,9.5,IF,Merit,8.01,1
+S0149,M,19,Rural,Mate-Info,7.17,IF,Merit,8.75,1
+S0150,F,20,Urban,Economic,8.22,IF,Socială,8.49,1
+S0151,M,21,Rural,Uman,8.44,IF,Merit,8.45,1
+S0152,M,20,Rural,Uman,8.29,IF,Nicio bursă,8.56,1
+S0153,M,19,Urban,Științe sociale,7.87,IF,Merit,9.43,1
+S0154,M,21,Urban,Economic,7.91,IF,Merit,7.52,1
+S0155,M,21,Urban,Științe sociale,8.03,IF,Merit,8.48,1
+S0156,F,20,Rural,Uman,7.9,ID,Merit,7.64,1
+S0157,M,20,Urban,Științe sociale,8.67,ID,Merit,8.53,1
+S0158,F,21,Rural,Economic,9.55,IF,Socială,7.65,1
+S0159,M,18,Rural,Economic,7.61,IF,Socială,7.95,1
+S0160,F,18,Urban,Economic,7.04,IF,Socială,8.02,1
+S0161,M,19,Urban,Mate-Info,7.94,IF,Socială,8.79,1
+S0162,M,20,Rural,Științe sociale,9.81,ID,Socială,8.75,1
+S0163,F,21,Rural,Uman,7.44,IF,Merit,7.45,1
+S0164,F,23,Rural,Uman,9.15,IF,Socială,8.23,1
+S0165,F,22,Urban,Uman,9.17,IF,Nicio bursă,7.77,1
+S0166,M,20,Rural,Mate-Info,7.61,IF,Socială,7.44,1
+S0167,F,20,Urban,Mate-Info,8.4,IF,Nicio bursă,8.07,1
+S0168,M,19,Rural,Economic,9.14,ID,Merit,8.01,1
+S0169,M,20,Rural,Uman,7.73,IF,Nicio bursă,9.66,1
+S0170,F,20,Urban,Mate-Info,7.86,IF,Nicio bursă,8.46,1
+S0171,F,21,Rural,Economic,7.59,ID,Socială,7.37,1
+S0172,M,19,Urban,Uman,7.29,IF,Nicio bursă,7.86,1
+S0173,M,21,Urban,Științe sociale,7.55,IF,Merit,8.81,1
+S0174,F,23,Rural,Economic,7.14,IF,Merit,9.45,1
+S0175,F,20,Urban,Mate-Info,8.02,IF,Nicio bursă,7.25,1
+S0176,F,21,Urban,Mate-Info,7.46,ID,Nicio bursă,7.07,1
+S0177,M,22,Rural,Economic,8.16,IF,Merit,9.32,1
+S0178,M,20,Urban,Economic,6.91,ID,Merit,8.43,1
+S0179,M,21,Urban,Mate-Info,8.23,IF,Merit,7.68,1
+S0180,M,21,Urban,Științe sociale,8.58,ID,Merit,8.52,1
+S0181,M,21,Rural,Uman,6.6,IF,Nicio bursă,6.62,1
+S0182,M,19,Urban,Științe sociale,8.26,IF,Socială,8.2,1
+S0183,F,21,Rural,Economic,8.86,IF,Merit,8.4,1
+S0184,M,21,Rural,Științe sociale,7.15,ID,Merit,8.75,1
+S0185,M,23,Urban,Mate-Info,9.17,IF,Merit,7.59,1
+S0186,M,22,Urban,Economic,8.29,IF,Merit,8.25,1
+S0187,F,24,Urban,Uman,7.51,IF,Nicio bursă,7.64,1
+S0188,M,19,Rural,Mate-Info,7.96,IF,Nicio bursă,8.35,1
+S0189,M,22,Urban,Mate-Info,8.39,ID,Nicio bursă,7.66,1
+S0190,F,21,Urban,Uman,8.05,IF,Merit,7.96,1
+S0191,M,24,Urban,Uman,8.38,IF,Nicio bursă,7.6,1
+S0192,M,19,Urban,Științe sociale,7.36,IF,Nicio bursă,8.59,1
+S0193,M,19,Urban,Economic,8.12,IF,Nicio bursă,8.72,1
+S0194,M,20,Rural,Uman,7.01,IF,Socială,8.06,1
+S0195,M,17,Rural,Uman,7.92,IF,Merit,8.22,1
+S0196,F,20,Urban,Economic,7.37,IF,Merit,7.33,1
+S0197,F,19,Urban,Uman,7.49,IF,Merit,8.02,1
+S0198,F,21,Urban,Uman,8.87,IF,Merit,8.17,1
+S0199,M,21,Urban,Științe sociale,8.76,IF,Merit,9.77,1
+S0200,M,23,Rural,Mate-Info,8.43,IF,Socială,7.53,1
+S0201,M,22,Urban,Mate-Info,7.24,IF,Nicio bursă,9.08,1
+S0202,F,20,Rural,Mate-Info,7.78,IF,Socială,8.8,1
+S0203,M,19,Rural,Mate-Info,8.85,ID,Merit,8.37,1
+S0204,M,21,Urban,Uman,8.1,ID,Nicio bursă,9.26,1
+S0205,F,19,Rural,Economic,9.62,IF,Nicio bursă,8.42,1
+S0206,M,23,Rural,Economic,8.28,IF,Nicio bursă,8.43,1
+S0207,F,22,Rural,Științe sociale,8.13,ID,Nicio bursă,8.17,1
+S0208,F,20,Rural,Științe sociale,7.78,IF,Socială,8.93,1
+S0209,F,18,Urban,Uman,8.09,IF,Nicio bursă,8.86,1
+S0210,M,23,Urban,Economic,7.89,IF,Merit,7.82,1
+S0211,M,20,Rural,Economic,8.5,IF,Merit,7.41,1
+S0212,M,22,Urban,Mate-Info,8.67,IF,Merit,8.08,1
+S0213,M,18,Urban,Uman,7.45,IF,Merit,7.72,1
+S0214,M,20,Urban,Uman,7.07,ID,Merit,8.16,1
+S0215,M,21,Urban,Mate-Info,6.71,ID,Nicio bursă,8.94,1
+S0216,M,21,Urban,Uman,8.36,IF,Nicio bursă,7.93,1
+S0217,F,20,Rural,Uman,7.23,IF,Socială,8.17,1
+S0218,M,21,Urban,Științe sociale,6.49,IF,Merit,8.23,1
+S0219,F,19,Urban,Economic,8.27,IF,Nicio bursă,8.71,1
+S0220,M,20,Urban,Uman,9.75,IF,Nicio bursă,6.85,1
+S0221,M,21,Urban,Științe sociale,8.0,IF,Merit,7.84,1
+S0222,M,21,Rural,Economic,8.59,ID,Nicio bursă,8.33,1
+S0223,F,22,Rural,Mate-Info,8.06,IF,Merit,8.92,1
+S0224,F,19,Rural,Științe sociale,7.93,IF,Merit,7.9,1
+S0225,F,18,Rural,Științe sociale,8.64,ID,Nicio bursă,7.07,1
+S0226,F,22,Urban,Economic,7.8,IF,Merit,8.57,1
+S0227,M,21,Rural,Mate-Info,8.19,IF,Socială,7.82,1
+S0228,F,19,Urban,Științe sociale,8.23,IF,Nicio bursă,7.49,1
+S0229,M,23,Urban,Uman,7.53,IF,Nicio bursă,7.83,1
+S0230,M,21,Urban,Uman,8.69,IF,Merit,8.09,1
+S0231,F,22,Urban,Uman,7.88,IF,Merit,7.84,1
+S0232,F,21,Urban,Mate-Info,7.47,IF,Merit,6.88,1
+S0233,F,24,Rural,Științe sociale,8.38,ID,Nicio bursă,8.74,1
+S0234,F,23,Rural,Uman,7.37,IF,Socială,8.96,1
+S0235,F,20,Rural,Mate-Info,8.02,IF,Merit,8.59,1
+S0236,F,22,Rural,Uman,7.99,IF,Nicio bursă,7.52,1
+S0237,F,21,Urban,Economic,8.76,IF,Socială,8.08,1
+S0238,F,23,Rural,Științe sociale,8.33,IF,Merit,8.2,1
+S0239,M,19,Urban,Științe sociale,7.98,IF,Socială,8.56,1
+S0240,F,22,Rural,Mate-Info,8.57,IF,Nicio bursă,8.6,1
+S0241,F,22,Urban,Mate-Info,8.97,IF,Merit,7.76,1
+S0242,M,18,Urban,Științe sociale,8.39,IF,Merit,8.25,1
+S0243,F,19,Rural,Uman,8.01,IF,Nicio bursă,8.47,1
+S0244,M,17,Urban,Uman,7.08,IF,Socială,9.07,1
+S0245,M,20,Urban,Economic,7.25,ID,Socială,8.62,1
+S0246,F,22,Rural,Uman,7.79,IF,Socială,8.67,1
+S0247,M,23,Urban,Mate-Info,7.57,IF,Merit,8.25,1
+S0248,M,21,Rural,Mate-Info,7.87,IF,Merit,9.05,1
+S0249,M,23,Rural,Uman,8.04,IF,Socială,8.45,1
+S0250,M,18,Rural,Mate-Info,8.37,IF,Merit,7.68,1
+S0251,F,18,Urban,Științe sociale,7.95,IF,Merit,9.04,1
+S0252,M,20,Urban,Științe sociale,8.34,IF,Nicio bursă,8.62,1
+S0253,F,21,Urban,Uman,8.05,IF,Nicio bursă,7.93,1
+S0254,M,20,Rural,Științe sociale,6.62,IF,Nicio bursă,7.91,1
+S0255,M,17,Urban,Științe sociale,7.34,IF,Nicio bursă,8.38,1
+S0256,M,20,Rural,Economic,7.9,IF,Merit,8.48,1
+S0257,M,19,Rural,Economic,7.15,ID,Nicio bursă,8.32,1
+S0258,F,22,Urban,Științe sociale,8.42,IF,Merit,8.39,1
+S0259,F,21,Rural,Uman,9.07,IF,Nicio bursă,9.22,1
+S0260,M,19,Urban,Economic,8.85,IF,Nicio bursă,8.84,1
+S0261,M,20,Urban,Mate-Info,7.85,IF,Nicio bursă,8.31,1
+S0262,F,19,Urban,Mate-Info,9.04,IF,Nicio bursă,8.76,1
+S0263,M,20,Urban,Mate-Info,8.1,IF,Socială,7.58,1
+S0264,M,22,Urban,Uman,7.76,IF,Merit,8.44,1
+S0265,M,19,Rural,Științe sociale,7.57,IF,Socială,9.29,1
+S0266,F,21,Rural,Mate-Info,7.79,IF,Socială,8.07,1
+S0267,F,20,Rural,Uman,7.73,IF,Merit,7.69,1
+S0268,F,19,Urban,Economic,8.12,IF,Nicio bursă,7.81,1
+S0269,M,20,Urban,Științe sociale,8.11,IF,Nicio bursă,7.55,1
+S0270,M,19,Urban,Economic,8.0,IF,Merit,7.73,1
+S0271,F,20,Rural,Uman,8.31,IF,Nicio bursă,7.98,1
+S0272,F,19,Urban,Mate-Info,8.83,IF,Nicio bursă,7.36,1
+S0273,F,23,Rural,Mate-Info,8.66,IF,Nicio bursă,8.21,1
+S0274,F,21,Rural,Uman,6.96,IF,Nicio bursă,8.74,1
+S0275,M,19,Urban,Mate-Info,6.21,ID,Socială,7.66,1
+S0276,F,21,Urban,Științe sociale,8.65,IF,Nicio bursă,9.11,1
+S0277,M,20,Rural,Uman,7.04,IF,Nicio bursă,8.51,1
+S0278,F,20,Urban,Economic,7.84,IF,Merit,8.82,1
+S0279,M,21,Rural,Uman,7.18,IF,Socială,7.81,1
+S0280,F,22,Urban,Științe sociale,6.74,IF,Nicio bursă,8.71,1
+S0281,F,20,Urban,Științe sociale,8.38,IF,Merit,7.54,1
+S0282,F,20,Rural,Uman,8.53,ID,Nicio bursă,8.73,1
+S0283,F,20,Urban,Uman,7.6,IF,Nicio bursă,8.3,1
+S0284,M,17,Rural,Mate-Info,6.19,IF,Merit,8.53,1
+S0285,F,18,Urban,Științe sociale,7.62,ID,Socială,7.49,1
+S0286,M,23,Rural,Uman,8.27,IF,Nicio bursă,7.66,1
+S0287,M,23,Rural,Uman,6.96,IF,Socială,8.56,1
+S0288,M,20,Urban,Științe sociale,8.13,IF,Merit,7.63,1
+S0289,M,21,Rural,Uman,7.99,IF,Merit,8.48,1
+S0290,F,21,Urban,Mate-Info,8.41,IF,Merit,7.38,1
+S0291,M,25,Urban,Științe sociale,8.08,ID,Nicio bursă,8.71,1
+S0292,M,22,Urban,Mate-Info,7.32,IF,Merit,7.46,1
+S0293,M,20,Rural,Mate-Info,8.84,IF,Nicio bursă,8.53,1
+S0294,F,19,Rural,Mate-Info,7.89,IF,Merit,8.58,1
+S0295,F,18,Urban,Mate-Info,7.98,IF,Merit,7.78,1
+S0296,F,21,Urban,Științe sociale,7.35,ID,Nicio bursă,8.55,1
+S0297,F,19,Rural,Mate-Info,7.69,IF,Nicio bursă,8.36,1
+S0298,M,18,Urban,Mate-Info,7.38,IF,Merit,7.88,1
+S0299,M,20,Urban,Uman,7.88,IF,Socială,7.59,1
+S0300,F,19,Rural,Științe sociale,9.2,IF,Merit,7.02,1
+S0301,M,23,Urban,Științe sociale,7.04,IF,Socială,8.41,1
+S0302,M,22,Rural,Economic,6.87,IF,Nicio bursă,7.26,1
+S0303,M,20,Urban,Științe sociale,9.03,IF,Merit,8.26,1
+S0304,F,23,Rural,Științe sociale,7.85,IF,Merit,8.04,1
+S0305,F,21,Urban,Economic,7.53,IF,Merit,8.61,1
+S0306,M,19,Urban,Științe sociale,8.73,IF,Nicio bursă,8.02,1
+S0307,F,23,Rural,Științe sociale,7.58,IF,Nicio bursă,8.0,1
+S0308,F,21,Urban,Științe sociale,9.28,IF,Merit,8.64,1
+S0309,F,19,Rural,Științe sociale,8.47,IF,Nicio bursă,8.4,1
+S0310,F,20,Urban,Economic,7.66,IF,Merit,8.39,1
+S0311,F,19,Rural,Științe sociale,9.51,IF,Merit,8.48,1
+S0312,M,18,Rural,Științe sociale,7.58,IF,Nicio bursă,7.28,1
+S0313,F,22,Rural,Economic,8.52,IF,Nicio bursă,8.65,1
+S0314,M,23,Rural,Uman,8.21,IF,Nicio bursă,8.57,1
+S0315,M,18,Urban,Mate-Info,8.91,ID,Socială,7.59,1
+S0316,F,21,Urban,Uman,9.09,IF,Merit,8.05,1
+S0317,M,20,Rural,Economic,8.02,IF,Nicio bursă,8.18,1
+S0318,M,20,Rural,Mate-Info,7.47,IF,Merit,8.12,1
+S0319,M,20,Rural,Economic,8.32,IF,Socială,8.4,1
+S0320,F,19,Urban,Economic,7.53,IF,Merit,9.06,1
+S0321,F,21,Urban,Științe sociale,9.41,IF,Nicio bursă,8.85,1
+S0322,M,19,Urban,Mate-Info,8.1,ID,Merit,7.41,1
+S0323,F,21,Urban,Științe sociale,7.74,IF,Merit,8.57,1
+S0324,F,20,Rural,Mate-Info,8.13,ID,Nicio bursă,9.0,1
+S0325,F,20,Rural,Economic,7.06,IF,Merit,8.43,1
+S0326,F,19,Rural,Economic,7.32,IF,Socială,8.85,1
+S0327,M,20,Urban,Uman,8.84,ID,Merit,9.41,1
+S0328,M,22,Urban,Mate-Info,7.54,IF,Merit,8.81,1
+S0329,F,21,Urban,Științe sociale,7.27,IF,Merit,8.35,1
+S0330,F,19,Rural,Uman,8.38,IF,Merit,8.83,1
+S0331,M,21,Rural,Uman,8.83,IF,Nicio bursă,8.29,1
+S0332,M,22,Urban,Uman,8.5,IF,Merit,8.21,1
+S0333,F,18,Rural,Științe sociale,8.7,IF,Nicio bursă,7.99,1
+S0334,M,21,Urban,Uman,7.47,IF,Socială,9.14,1
+S0335,F,20,Urban,Științe sociale,7.0,IF,Socială,7.71,1
+S0336,F,21,Rural,Uman,9.05,IF,Socială,9.12,1
+S0337,M,19,Urban,Științe sociale,7.77,IF,Socială,8.5,1
+S0338,M,18,Rural,Economic,7.82,IF,Nicio bursă,7.36,1
+S0339,F,18,Urban,Economic,8.93,IF,Merit,8.42,1
+S0340,F,21,Rural,Economic,8.39,IF,Merit,6.94,1
+S0341,M,21,Rural,Economic,8.32,IF,Nicio bursă,8.58,1
+S0342,F,19,Rural,Economic,9.52,IF,Nicio bursă,8.73,1
+S0343,M,21,Urban,Uman,7.55,IF,Nicio bursă,7.84,1
+S0344,F,18,Urban,Uman,8.65,IF,Socială,8.27,1
+S0345,M,20,Rural,Uman,8.04,IF,Nicio bursă,9.37,1
+S0346,M,19,Rural,Științe sociale,8.19,IF,Socială,7.9,1
+S0347,M,20,Urban,Științe sociale,9.07,IF,Socială,7.56,1
+S0348,F,21,Urban,Științe sociale,8.36,IF,Merit,9.09,1
+S0349,F,19,Urban,Științe sociale,8.38,IF,Socială,9.38,1
+S0350,M,20,Rural,Economic,8.75,IF,Merit,8.2,1
+S0351,F,22,Urban,Economic,7.74,IF,Merit,8.81,1
+S0352,M,20,Urban,Economic,7.41,ID,Nicio bursă,9.0,1
+S0353,M,22,Rural,Mate-Info,7.27,ID,Merit,7.75,1
+S0354,F,19,Urban,Uman,6.62,IF,Merit,7.91,1
+S0355,F,21,Urban,Științe sociale,9.44,IF,Merit,8.94,1
+S0356,M,23,Urban,Științe sociale,7.23,IF,Nicio bursă,9.21,1
+S0357,F,17,Rural,Economic,7.85,IF,Socială,8.54,1
+S0358,F,19,Rural,Științe sociale,7.81,IF,Socială,7.67,1
+S0359,M,21,Rural,Științe sociale,8.22,IF,Nicio bursă,9.39,1
+S0360,M,20,Rural,Uman,8.57,IF,Nicio bursă,7.88,1
+S0361,F,21,Rural,Economic,8.6,IF,Merit,8.0,1
+S0362,M,20,Rural,Uman,7.59,IF,Nicio bursă,8.41,1
+S0363,M,21,Rural,Mate-Info,7.88,IF,Nicio bursă,9.13,1
+S0364,F,20,Urban,Mate-Info,8.2,IF,Nicio bursă,8.71,1
+S0365,M,22,Urban,Mate-Info,7.83,ID,Merit,8.45,1
+S0366,M,21,Rural,Economic,9.13,IF,Nicio bursă,8.48,1
+S0367,F,21,Urban,Științe sociale,8.34,IF,Socială,8.23,1
+S0368,F,20,Urban,Economic,8.51,IF,Merit,8.53,1
+S0369,M,20,Rural,Economic,8.46,IF,Socială,6.68,1
+S0370,M,20,Urban,Științe sociale,8.82,IF,Merit,8.02,1
+S0371,F,21,Urban,Uman,8.13,IF,Merit,8.34,1
+S0372,F,20,Urban,Mate-Info,7.09,IF,Nicio bursă,7.51,1
+S0373,F,21,Urban,Uman,8.28,IF,Merit,8.43,1
+S0374,F,24,Urban,Mate-Info,7.54,IF,Socială,8.08,1
+S0375,M,22,Rural,Economic,7.63,IF,Socială,9.25,1
+S0376,F,20,Rural,Mate-Info,8.41,IF,Merit,9.14,1
+S0377,F,22,Rural,Economic,8.87,IF,Nicio bursă,7.92,1
+S0378,M,20,Urban,Uman,8.01,IF,Merit,8.11,1
+S0379,F,17,Rural,Economic,8.22,ID,Merit,8.16,1
+S0380,M,19,Urban,Uman,9.19,IF,Merit,7.93,1
+S0381,F,18,Urban,Științe sociale,8.17,IF,Merit,8.32,1
+S0382,F,20,Urban,Științe sociale,9.82,IF,Merit,7.75,1
+S0383,F,21,Urban,Științe sociale,8.4,IF,Nicio bursă,7.52,1
+S0384,M,23,Rural,Economic,6.77,IF,Nicio bursă,8.57,1
+S0385,M,21,Rural,Științe sociale,8.53,IF,Merit,8.58,1
+S0386,F,20,Urban,Mate-Info,8.27,ID,Nicio bursă,7.72,1
+S0387,M,22,Rural,Uman,8.9,IF,Nicio bursă,8.74,1
+S0388,M,17,Urban,Uman,8.47,IF,Nicio bursă,7.82,1
+S0389,M,21,Rural,Mate-Info,7.9,IF,Socială,8.35,1
+S0390,M,22,Rural,Economic,7.14,IF,Merit,8.69,1
+S0391,M,18,Urban,Economic,7.85,IF,Merit,8.18,1
+S0392,M,22,Rural,Uman,7.4,IF,Nicio bursă,8.47,1
+S0393,F,21,Urban,Științe sociale,7.59,IF,Nicio bursă,7.89,1
+S0394,F,20,Rural,Economic,8.41,IF,Merit,8.08,1
+S0395,M,21,Urban,Economic,9.17,IF,Merit,8.08,1
+S0396,F,24,Urban,Mate-Info,8.28,ID,Nicio bursă,7.75,1
+S0397,F,21,Rural,Mate-Info,7.16,IF,Nicio bursă,8.09,1
+S0398,F,21,Rural,Științe sociale,8.31,ID,Nicio bursă,7.27,1
+S0399,F,20,Urban,Economic,8.84,IF,Nicio bursă,7.91,1
+S0400,M,19,Rural,Economic,7.57,ID,Merit,8.03,1
+S0401,F,22,Rural,Mate-Info,7.91,IF,Socială,8.05,1
+S0402,F,19,Urban,Economic,8.01,IF,Nicio bursă,8.06,1
+S0403,M,21,Urban,Uman,7.45,ID,Merit,8.16,1
+S0404,M,20,Rural,Mate-Info,8.45,IF,Socială,8.49,1
+S0405,F,21,Urban,Științe sociale,7.92,ID,Nicio bursă,8.72,1
+S0406,F,21,Urban,Mate-Info,8.29,IF,Merit,7.81,1
+S0407,F,22,Urban,Economic,7.38,IF,Nicio bursă,7.48,1
+S0408,F,20,Rural,Științe sociale,7.69,IF,Socială,7.57,1
+S0409,F,20,Rural,Mate-Info,8.51,IF,Nicio bursă,7.91,1
+S0410,F,19,Urban,Uman,7.74,IF,Merit,7.99,1
+S0411,M,20,Rural,Uman,9.21,IF,Merit,7.74,1
+S0412,F,21,Urban,Mate-Info,7.72,IF,Nicio bursă,7.42,1
+S0413,F,22,Rural,Uman,8.16,IF,Merit,7.93,1
+S0414,M,19,Urban,Uman,8.65,IF,Nicio bursă,8.31,1
+S0415,M,22,Urban,Uman,7.01,IF,Nicio bursă,8.56,1
+S0416,M,23,Rural,Științe sociale,6.77,IF,Merit,7.87,1
+S0417,M,21,Urban,Uman,6.93,IF,Socială,7.95,1
+S0418,F,23,Rural,Uman,8.88,IF,Socială,7.64,1
+S0419,F,19,Rural,Uman,7.61,IF,Merit,8.18,1
+S0420,F,19,Urban,Științe sociale,9.79,IF,Nicio bursă,7.69,1
+S0421,F,18,Urban,Mate-Info,7.61,IF,Nicio bursă,8.54,1
+S0422,F,23,Rural,Economic,8.13,ID,Nicio bursă,7.13,1
+S0423,F,21,Urban,Uman,9.08,IF,Nicio bursă,7.98,1
+S0424,M,20,Urban,Mate-Info,9.4,IF,Socială,8.38,1
+S0425,F,21,Urban,Uman,9.44,IF,Nicio bursă,8.31,1
+S0426,M,19,Urban,Științe sociale,8.85,IF,Nicio bursă,9.82,1
+S0427,M,24,Urban,Mate-Info,8.72,IF,Nicio bursă,8.41,1
+S0428,F,21,Rural,Științe sociale,8.41,IF,Nicio bursă,7.6,1
+S0429,M,21,Rural,Uman,8.54,IF,Merit,8.14,1
+S0430,F,22,Urban,Uman,7.61,IF,Nicio bursă,7.13,1
+S0431,M,21,Urban,Științe sociale,7.43,ID,Merit,8.15,1
+S0432,F,21,Urban,Economic,8.0,ID,Merit,7.7,1
+S0433,M,19,Rural,Științe sociale,7.88,IF,Merit,8.75,1
+S0434,F,21,Urban,Uman,7.68,IF,Nicio bursă,7.87,1
+S0435,F,23,Rural,Științe sociale,8.49,IF,Nicio bursă,8.13,1
+S0436,F,23,Rural,Economic,8.67,IF,Nicio bursă,7.82,1
+S0437,F,23,Rural,Științe sociale,8.06,IF,Nicio bursă,9.24,1
+S0438,F,20,Urban,Economic,9.03,IF,Socială,8.01,1
+S0439,M,19,Rural,Economic,7.2,IF,Nicio bursă,9.3,1
+S0440,M,20,Urban,Științe sociale,7.86,IF,Socială,8.69,1
+S0441,M,21,Rural,Științe sociale,7.5,IF,Merit,8.49,1
+S0442,F,22,Urban,Mate-Info,6.69,ID,Merit,8.42,1
+S0443,M,18,Rural,Uman,7.94,ID,Nicio bursă,8.44,1
+S0444,F,23,Urban,Economic,7.91,IF,Nicio bursă,7.04,1
+S0445,F,20,Rural,Mate-Info,9.06,IF,Merit,8.03,1
+S0446,M,20,Urban,Științe sociale,8.44,ID,Merit,8.71,1
+S0447,M,19,Urban,Uman,7.28,IF,Nicio bursă,8.17,1
+S0448,F,18,Urban,Mate-Info,9.3,IF,Merit,7.36,1
+S0449,M,22,Urban,Economic,8.85,IF,Nicio bursă,8.17,1
+S0450,F,21,Rural,Mate-Info,8.41,IF,Nicio bursă,9.22,1
+S0451,F,19,Rural,Economic,7.84,IF,Socială,8.95,1
+S0452,F,19,Urban,Științe sociale,7.33,ID,Merit,8.16,1
+S0453,F,20,Rural,Uman,7.74,ID,Nicio bursă,8.77,1
+S0454,F,23,Urban,Uman,8.76,IF,Nicio bursă,7.98,1
+S0455,M,20,Urban,Uman,9.32,IF,Socială,7.18,1
+S0456,M,18,Rural,Științe sociale,9.08,ID,Nicio bursă,7.65,1
+S0457,F,20,Urban,Economic,7.66,IF,Merit,9.14,1
+S0458,F,20,Urban,Științe sociale,7.22,ID,Socială,8.04,1
+S0459,M,16,Rural,Uman,8.1,IF,Nicio bursă,8.05,1
+S0460,M,20,Urban,Științe sociale,6.76,IF,Nicio bursă,8.02,1
+S0461,F,20,Urban,Științe sociale,8.23,IF,Merit,9.34,1
+S0462,M,22,Urban,Științe sociale,7.9,IF,Nicio bursă,9.18,1
+S0463,F,23,Urban,Economic,7.67,IF,Socială,9.53,1
+S0464,M,22,Rural,Mate-Info,6.88,IF,Merit,8.1,1
+S0465,F,20,Rural,Mate-Info,8.36,IF,Merit,8.38,1
+S0466,M,19,Rural,Științe sociale,7.63,IF,Nicio bursă,7.29,1
+S0467,F,24,Urban,Mate-Info,7.18,IF,Merit,9.09,1
+S0468,M,21,Urban,Mate-Info,5.99,ID,Merit,7.5,1
+S0469,M,21,Rural,Științe sociale,7.98,ID,Merit,8.33,1
+S0470,F,20,Urban,Științe sociale,9.24,IF,Nicio bursă,7.54,1
+S0471,M,21,Urban,Uman,9.16,IF,Nicio bursă,7.85,1
+S0472,F,20,Urban,Mate-Info,7.68,IF,Nicio bursă,7.7,1
+S0473,M,20,Urban,Economic,7.58,IF,Merit,7.84,1
+S0474,F,20,Rural,Științe sociale,8.33,ID,Nicio bursă,7.88,1
+S0475,M,20,Rural,Uman,7.3,IF,Socială,7.87,1
+S0476,F,20,Rural,Economic,8.21,IF,Nicio bursă,8.7,1
+S0477,M,19,Urban,Mate-Info,8.54,ID,Nicio bursă,7.54,1
+S0478,F,21,Rural,Uman,8.86,IF,Merit,8.33,1
+S0479,M,20,Rural,Științe sociale,7.93,IF,Nicio bursă,8.93,1
+S0480,F,23,Urban,Economic,7.86,ID,Merit,7.89,1
+S0481,F,17,Urban,Științe sociale,7.39,IF,Socială,7.77,1
+S0482,F,22,Rural,Mate-Info,7.42,ID,Merit,8.06,1
+S0483,M,22,Rural,Economic,7.84,IF,Merit,8.91,1
+S0484,F,17,Rural,Mate-Info,8.26,IF,Merit,8.32,1
+S0485,M,20,Rural,Mate-Info,8.64,IF,Nicio bursă,7.88,1
+S0486,F,20,Urban,Uman,7.44,ID,Merit,8.49,1
+S0487,M,18,Rural,Științe sociale,9.04,IF,Nicio bursă,7.54,1
+S0488,F,19,Rural,Economic,7.81,IF,Socială,8.61,1
+S0489,M,19,Urban,Mate-Info,7.99,IF,Merit,8.45,1
+S0490,M,23,Rural,Mate-Info,7.48,IF,Nicio bursă,8.02,1
+S0491,F,22,Urban,Economic,6.3,IF,Merit,7.7,1
+S0492,M,22,Urban,Mate-Info,8.62,IF,Socială,7.67,1
+S0493,M,22,Urban,Uman,8.52,IF,Nicio bursă,8.52,1
+S0494,F,19,Rural,Uman,7.8,IF,Merit,8.94,1
+S0495,M,20,Rural,Uman,8.05,IF,Merit,7.82,1
+S0496,M,21,Urban,Uman,8.36,IF,Merit,8.48,1
+S0497,M,19,Rural,Mate-Info,6.91,IF,Nicio bursă,6.95,1
+S0498,F,22,Rural,Economic,7.63,ID,Nicio bursă,7.85,1
+S0499,M,20,Urban,Economic,8.56,IF,Nicio bursă,8.18,1
+S0500,F,20,Urban,Economic,7.12,ID,Nicio bursă,7.65,1

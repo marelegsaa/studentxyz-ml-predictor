@@ -1,0 +1,22 @@
+﻿Vârstă
+MedieAbsolvire
+Sex_F
+Sex_M
+Domiciliu_Rural
+Domiciliu_Urban
+ProfilAnterior_Economic
+ProfilAnterior_Mate-Info
+ProfilAnterior_Uman
+ProfilAnterior_Științe sociale
+FormăÎnvățământ_ID
+FormăÎnvățământ_IF
+Econometrie (S2) (S2) (S2) (S2)
+Educație fizică (S2) (S2) (S2) (S2)
+Limba engleză și comunicare de specialitate (S2) (S2) (S2) (S2)
+Limba franceză și comunicare de specialitate (S2) (S2) (S2) (S2)
+Limba română și comunicare de specialitate (S2) (S2) (S2) (S2)
+Macroeconomie aplicată (S2) (S2) (S2) (S2)
+Managementul proiectelor (S2) (S2) (S2) (S2)
+Rețele de calculatoare (S2) (S2) (S2) (S2)
+Simulări informatice (S2) (S2) (S2) (S2)
+Sisteme informatice de gestiune (S2) (S2) (S2) (S2)

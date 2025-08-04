@@ -1,0 +1,22 @@
+﻿Vârstă
+MedieAbsolvire
+Sex_F
+Sex_M
+Domiciliu_Rural
+Domiciliu_Urban
+ProfilAnterior_Economic
+ProfilAnterior_Mate-Info
+ProfilAnterior_Uman
+ProfilAnterior_Științe sociale
+FormăÎnvățământ_ID
+FormăÎnvățământ_IF
+Analiză economico-financiară (S1) (S1) (S1)
+Baze de date (S1) (S1) (S1)
+Educație fizică (S1) (S1) (S1)
+Limba engleză și comunicare de specialitate (S1) (S1) (S1)
+Limba franceză și comunicare de specialitate (S1) (S1) (S1)
+Limba română și comunicare de specialitate (S1) (S1) (S1)
+Matematici financiare (S1) (S1) (S1)
+Microeconomie aplicată (S1) (S1) (S1)
+Programare orientată pe obiect (S1) (S1) (S1)
+Statistică aplicată (S1) (S1) (S1)
