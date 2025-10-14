@@ -10,7 +10,7 @@ proiectul a fost dezvoltat ca o componentă pentru viitoarea integrare în platf
 ## structură
 
 ```
-studentxyz-ml-predictor/
+studentxyz_tensorflow/
 ├── README.md           
 ├── input_batch.csv        
 ├── predictie.xlsx           
@@ -52,6 +52,8 @@ python app.py
 ```
 aceasta va deschide o interfață grafică (gui)
 
+<img src="screenshots/gui.png" alt="gui" width="400"/>
+
 alegi tranziția academică din dropdown:
 - (anul 1, sem 1) -> (anul 1, sem 2)
 - (anul 1, sem 2) -> (anul 2, sem 1)
@@ -79,13 +81,7 @@ aplicația va procesa datele și va salva predicțiile la locația aleasă de ti
 
 ## exemple de rezultate
 
-```
-IDStudent | ProbabilitateBursa(%) | ProbabilitateAbsolvire(%)
-----------|----------------------|-------------------------
-12345     | 85.3                 | 92.1
-12346     | 23.7                 | 67.4
-12347     | 91.2                 | 89.8
-```
+<img src="screenshots/excel.png" alt="excel"/>
 
 ## licență
 
